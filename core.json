@@ -1,7 +1,7 @@
 {
   "primary-machine": {
     "primary-dock": {
-        "day-to-day": ["Dia Browser",  "Slack"],
+        "day-to-day": ["Ardia Browser",  "Slack"],
         "development": ["Orca", "Rex (+Leaf)"],
         "front-end": ["Helium Browser", "Figma"],
         "back-end": ["Yaak", "TablePro", "Orbstack"],
